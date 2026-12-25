@@ -1,0 +1,294 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+$schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+
+categories:
+  - name: Operating Systems
+    description: "NAS operating systems and installers"
+    repos:
+      - url: https://github.com/ophub/fnnas
+        description: "Builds FnNAS images for Amlogic, Allwinner, and Rockchip boards"
+      - url: https://github.com/retronas/retronas
+        description: "Turns a Pi, old PC, or VM into storage for retro computers"
+      - url: https://github.com/kekylin/debnas
+        description: "Configures Debian as a NAS with shares, RAID, and Docker"
+      - url: https://github.com/mos-nas/mos-releases
+        description: "Modular OS for small home servers and homelabs"
+      - url: https://github.com/rockstor/rockstor-core
+        description: "Linux NAS built on Btrfs"
+      - url: https://github.com/nasty-project/nasty
+        description: "NAS appliance on NixOS and bcachefs"
+      - url: https://github.com/TheLinuxGuy/free-unraid
+        description: "Notes on replicating Unraid features with Linux tools"
+      - url: https://github.com/timoknapp/rpi-nas
+        description: "Sets up a NAS on a Raspberry Pi"
+      - url: https://github.com/rockstor/rockon-registry
+        description: "Registry of Rock-on apps for Rockstor"
+      - url: https://github.com/rockstor/rockstor-installer
+        description: "Kiwi-ng config that builds Rockstor installers"
+
+  - name: Synology
+    description: "DSM tools, packages, drivers, loaders, and clients"
+    subcategories:
+      - name: DSM
+        repos:
+          - url: https://github.com/007revad/Synology_HDD_db
+            description: "Adds drives to the DSM compatible-drive database"
+          - url: https://github.com/vdsm/virtual-dsm
+            description: "Runs DSM inside a Docker container"
+          - url: https://github.com/007revad/Synology_M2_volume
+            description: "Creates an M.2 volume on a Synology NAS"
+          - url: https://github.com/007revad/Video_Station_for_DSM_722
+            description: "Installs Video Station on DSM 7.2.2 and later"
+          - url: https://github.com/007revad/Synology_app_mover
+            description: "Moves DSM packages between volumes"
+          - url: https://github.com/jinlife/Synology_Photos_Face_Patch
+            description: "Patches face recognition in Synology Photos"
+          - url: https://github.com/007revad/Synology_enable_M2_volume
+            description: "Allows volumes on third-party M.2 drives"
+          - url: https://github.com/mrikirill/SynologyDDNSCloudflareMultidomain
+            description: "Cloudflare DDNS for DSM 7 and SRM"
+          - url: https://github.com/007revad/Synology_enable_Deduplication
+            description: "Enables dedup on unsupported SSDs and models"
+          - url: https://github.com/telnetdoogie-labs/synology-docker
+            description: "Updates Docker on Synology to a newer release"
+          - url: https://github.com/markdumay/synology-docker
+            description: "Updates or restores Docker and Compose on Synology"
+          - url: https://github.com/XPEnology-Community/SimplePermissionManager
+            description: "Manages shared-folder permissions in DSM"
+          - url: https://github.com/007revad/Synology_SMART_info
+            description: "Shows SMART test progress and drive attributes"
+          - url: https://github.com/MrCee/Synology-Homebrew
+            description: "Installs Homebrew and base packages on DSM"
+          - url: https://github.com/007revad/Transcode_for_x25
+            description: "Installs transcoding modules on DS425+ and DS225+"
+          - url: https://github.com/007revad/Synology_enable_M2_card
+            description: "Enables M.2 PCIe cards on unsupported models"
+          - url: https://github.com/007revad/Synology_Recover_Data
+            description: "Reads Synology drives on a regular computer"
+          - url: https://github.com/007revad/Synology_ContainerManager_IPv6
+            description: "Enables IPv6 on the Container Manager bridge"
+          - url: https://github.com/007revad/Synology_enable_eunit
+            description: "Enables an unsupported expansion unit"
+          - url: https://github.com/007revad/Synology_DSM_reinstall
+            description: "Reinstalls the same DSM version without data loss"
+          - url: https://github.com/007revad/Synology_Clear_Drive_Error
+            description: "Clears a critical drive error so DSM accepts it"
+          - url: https://github.com/007revad/Synology_Config_Backup
+            description: "Backs up and exports DSM configuration"
+          - url: https://github.com/toafez/LogAnalysis
+            description: "DSM 7 package for browsing system logs"
+          - url: https://github.com/rylos/synodeb
+            description: "Installs Debian 13 on selected Plus models"
+          - url: https://github.com/wkoszek/synology
+            description: "Scripts that make the DSM command line usable"
+          - url: https://github.com/007revad/Synology_Docker_Export
+            description: "Exports container settings as JSON files"
+          - url: https://github.com/007revad/Synology_SHR_switch
+            description: "Switches SHR and RAID Group and enables RAID F1"
+          - url: https://github.com/007revad/Synology_Plex_Backup
+            description: "Backs up Plex data on DSM 6 and DSM 7"
+          - url: https://github.com/007revad/Synology_CPU_temperature
+            description: "Reads Synology CPU temperature over SSH"
+          - url: https://github.com/007revad/Synology_Cleanup_Coredumps
+            description: "Removes core dumps left by crashed processes"
+      - name: Packages
+        repos:
+          - url: https://github.com/SynoCommunity/spksrc
+            description: "Cross-builds native packages for Synology NAS"
+          - url: https://github.com/SynologyOpenSource/synology-csi
+            description: "CSI driver that provisions volumes from a Synology NAS"
+          - url: https://github.com/jdel/sspks
+            description: "Hosts a Synology package repository"
+          - url: https://github.com/SynoCommunity/spkrepo
+            description: "Package repository server for SynoCommunity"
+          - url: https://github.com/tbc0309/sspks-imnks
+            description: "Self-hosted SPK repository for DSM 7"
+          - url: https://github.com/christian-schlichtherle/synology-csi-chart
+            description: "Helm chart for the Synology CSI driver"
+          - url: https://github.com/jdel/gosspks
+            description: "Synology package server written in Go"
+      - name: Drivers
+        repos:
+          - url: https://github.com/bb-qq/r8152
+            description: "DSM driver for Realtek USB 2.5GbE adapters"
+          - url: https://github.com/pdbear/syno_nvidia_gpu_driver
+            description: "NVIDIA driver for DiskStation models"
+          - url: https://github.com/jim3ma/synology-igc
+            description: "Intel I225 and I226 driver for the DSM kernel"
+      - name: Loaders
+        repos:
+          - url: https://github.com/RROrg/rr
+            description: "Redpill recovery loader for DSM on ordinary PCs"
+          - url: https://github.com/AuxXxilium/arc
+            description: "Redpill loader for DSM 7.x on x86-64 hardware"
+          - url: https://github.com/AuxXxilium/arc-control
+            description: "DSM app that manages the Arc loader"
+          - url: https://github.com/AuxXxilium/arc-utils
+            description: "Utilities for XPEnology setups"
+      - name: Clients
+        repos:
+          - url: https://github.com/N4S4/synology-api
+            description: "Python wrapper around the DSM API"
+          - url: https://github.com/kwent/syno
+            description: "Node.js wrapper and CLI for the DSM REST API"
+          - url: https://github.com/akari-sora/synology-nas-cli
+            description: "CLI that audits and repairs DSM 7 from the terminal"
+          - url: https://github.com/anojht/synology-cloud-sync-decrypt-tool
+            description: "Decrypts Synology Cloud Sync files"
+          - url: https://github.com/marnix/synology-decrypt
+            description: "Implements Cloud Sync encryption and decryption"
+          - url: https://github.com/YordiLorenzo/hbkit
+            description: "Reads a Hyper Backup archive without the NAS"
+          - url: https://github.com/alexiscn/SynologyKit
+            description: "Swift SDK for Synology File Station"
+          - url: https://github.com/aerialls/synology-srm
+            description: "Python client for the Synology SRM API"
+          - url: https://github.com/reddec/syno-cli
+            description: "CLI and library for the unofficial DSM API"
+
+  - name: TrueNAS
+    description: "TrueNAS CORE, SCALE, apps, and storage plugins"
+    repos:
+      - url: https://github.com/truenas/middleware
+        description: "Middleware for TrueNAS CORE, Enterprise, and SCALE"
+      - url: https://github.com/democratic-csi/democratic-csi
+        description: "CSI driver for TrueNAS and other storage"
+      - url: https://github.com/truenas/webui
+        description: "Web interface for TrueNAS"
+      - url: https://github.com/truenas/scale-build
+        description: "Build system for TrueNAS SCALE"
+      - url: https://github.com/truenas/truenas-proxmox-plugin
+        description: "Serves TrueNAS block storage to Proxmox VE"
+      - url: https://github.com/truenas/apps
+        description: "Docker Compose app catalog for TrueNAS"
+      - url: https://github.com/ngandrass/truenas-spindown-timer
+        description: "Spins down TrueNAS disks after idle time"
+      - url: https://github.com/truenas/charts
+        description: "App charts catalog for TrueNAS SCALE"
+      - url: https://github.com/truenas/core-build
+        description: "Build system for TrueNAS CORE and Enterprise"
+      - url: https://github.com/truenas/os
+        description: "FreeBSD base used by TrueNAS CORE"
+      - url: https://github.com/Supporterino/truenas-graphite-to-prometheus
+        description: "Exports SCALE metrics to Prometheus"
+      - url: https://github.com/truenas/documentation
+        description: "Documentation hub for TrueNAS"
+      - url: https://github.com/truenas/truenas-csi
+        description: "CSI driver for TrueNAS storage"
+      - url: https://github.com/arensb/ansible-truenas
+        description: "Ansible collection for managing TrueNAS"
+      - url: https://github.com/truenas/py-libzfs
+        description: "Python bindings for libzfs"
+      - url: https://github.com/truenas/py-SMART
+        description: "Python wrapper around smartctl"
+      - url: https://github.com/truenas/zettarepl
+        description: "ZFS replication used by TrueNAS"
+      - url: https://github.com/truenas/api_client
+        description: "Websocket client and midclt for TrueNAS"
+      - url: https://github.com/dak180/TrueNAS-Scripts
+        description: "Fan control and maintenance scripts for TrueNAS"
+      - url: https://github.com/marvinvr/truenas-auto-update
+        description: "Updates TrueNAS apps on a schedule"
+
+  - name: Unraid
+    description: "Unraid plugins, templates, APIs, and array tools"
+    repos:
+      - url: https://github.com/jbrodriguez/unbalance
+        description: "Moves files between disks in an Unraid array"
+      - url: https://github.com/selfhosters/unRAID-CA-templates
+        description: "Community Applications templates for Unraid"
+      - url: https://github.com/stephondoestech/unraid-config-guardian
+        description: "Builds recovery docs from a live Unraid host"
+      - url: https://github.com/dinglebear-ai/unraid
+        description: "Manages Unraid over GraphQL through MCP tools"
+      - url: https://github.com/ElectricBrainUK/UnraidAPI
+        description: "Node.js API for controlling Unraid hosts"
+      - url: https://github.com/unraid/api
+        description: "API, Connect, and UI for Unraid"
+      - url: https://github.com/unraid/lang-zh_CN
+        description: "Simplified Chinese translation of the Unraid UI"
+      - url: https://github.com/dkaser/unraid-tailscale
+        description: "Tailscale plugin that works with the array stopped"
+      - url: https://github.com/testdasi/grafana-unraid-stack
+        description: "Grafana and InfluxDB monitoring stack for Unraid"
+      - url: https://github.com/tinkerologie/unraid-management-agent
+        description: "REST, Prometheus, and MCP control of Unraid"
+      - url: https://github.com/tinkerologie/vault
+        description: "Backs up Unraid containers, VMs, and ZFS datasets"
+      - url: https://github.com/NebN/unraid-simple-monitoring-api
+        description: "REST metrics API for Unraid dashboards"
+      - url: https://github.com/llalon/unraid-plugin-composerize
+        description: "Converts Community Applications templates to Compose"
+      - url: https://github.com/unraid/docker-templates
+        description: "Docker templates maintained for Unraid"
+
+  - name: OpenMediaVault
+    description: "OpenMediaVault itself and related upgrade tools"
+    repos:
+      # also listed on awesome-selfhosted
+      - url: https://github.com/openmediavault/openmediavault
+        description: "Network-attached storage based on Debian"
+      - url: https://github.com/auanasgheps/snapraid-aio-script
+        description: "SnapRAID sync, scrub, and mail for Linux and OMV"
+      - url: https://github.com/openmediavault/openmediavault-k8s-recipes
+        description: "Community Kubernetes recipes for OMV"
+      - url: https://github.com/dleidert/openmediavault-upgrade
+        description: "Upgrades OpenMediaVault across major releases"
+
+  - name: QNAP
+    description: "QTS and QuTS hero tools, drivers, and clients"
+    repos:
+      - url: https://github.com/OneCDOnly/create-autorun
+        description: "Creates an autorun environment on QNAP NAS"
+      - url: https://github.com/OneCDOnly/sherpa
+        description: "Mini package manager for QNAP NAS"
+      - url: https://github.com/st771207/qnap-zfs-rescue
+        description: "Rescues a QuTS hero ZFS pool with bad metadata"
+      - url: https://github.com/0xGiddi/qnap8528
+        description: "Kernel module for the ITE8528 controller on QNAP"
+      - url: https://github.com/colinodell/python-qnapstats
+        description: "Python API for QNAP system statistics"
+      - url: https://github.com/qnap-dev/QNAP-CSI-PlugIn
+        description: "CSI driver for QNAP NAS volumes"
+      - url: https://github.com/bkram/qnapdisplay
+        description: "Python module for the QNAP LCD and panel keys"
+      - url: https://github.com/mark-s/QnapBackupDecryptor
+        description: "Decrypts Hybrid Backup Sync backup files"
+
+  - name: Storage
+    description: "Union filesystems, SnapRAID, and Cockpit storage plugins"
+    repos:
+      - url: https://github.com/trapexit/mergerfs
+        description: "Union filesystem that pools disks of mixed sizes"
+      - url: https://github.com/amadvance/snapraid
+        description: "Parity for disk arrays with recovery from six failures"
+      - url: https://github.com/45Drives/cockpit-file-sharing
+        description: "Cockpit plugin for Samba, NFS, iSCSI, and S3"
+      - url: https://github.com/45Drives/cockpit-navigator
+        description: "File browser for a NAS host in Cockpit"
+      - url: https://github.com/trapexit/mergerfs-tools
+        description: "Maintenance tools for a mergerfs pool"
+      - url: https://github.com/Chronial/snapraid-runner
+        description: "Cron wrapper for SnapRAID sync and scrub"
+      - url: https://github.com/Smurf-IV/Elucidate
+        description: "GUI over SnapRAID command-line operations"
+      - url: https://github.com/45Drives/cockpit-identities
+        description: "Cockpit plugin for NAS users and groups"
+      - url: https://github.com/automorphism88/snapraid-btrfs
+        description: "Ties SnapRAID to Btrfs snapshots"
+      - url: https://github.com/amadvance/snapraid-daemon
+        description: "SnapRAID daemon with a REST API and web UI"
+      - url: https://github.com/monstermuffin/mergerfs-cache-mover
+        description: "Moves files from a cache disk into mergerfs"
+      - url: https://github.com/45Drives/cockpit-benchmark
+        description: "Storage benchmark plugin for Cockpit"
+
+  - name: Other Hardware
+    description: "Asustor, UGREEN, and TerraMaster hardware tools"
+    repos:
+      - url: https://github.com/miskcoo/ugreen_leds_controller
+        description: "Controls LEDs on UGREEN DX and DXP NAS"
+      - url: https://github.com/mafredri/asustor-platform-driver
+        description: "Linux driver for ASUSTOR buttons and LEDs"
+      - url: https://github.com/fanthore/F4-220
+        description: "Notes on running OpenMediaVault on TerraMaster F4-220"
