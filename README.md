@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-nas?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-110-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-nas?color=blue)](https://github.com/abordage/awesome-nas/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-79,348-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-79,351-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-nas)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -152,7 +152,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Converts Community Applications templates to Compose [llalon/unraid-plugin-composerize](https://github.com/llalon/unraid-plugin-composerize) ☆`54`
 ## OpenMediaVault
 
-- Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,166`
+- Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,169`
 - SnapRAID sync, scrub, and mail for Linux and OMV [auanasgheps/snapraid-aio-script](https://github.com/auanasgheps/snapraid-aio-script) ☆`373`
 - Community Kubernetes recipes for OMV [openmediavault/openmediavault-k8s-recipes](https://github.com/openmediavault/openmediavault-k8s-recipes) ☆`97`
 ## QNAP
@@ -190,7 +190,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 > The most starred projects in this list, sorted by GitHub stars.
 
 1. Redpill recovery loader for DSM on ordinary PCs [RROrg/rr](https://github.com/RROrg/rr) ☆`8,900`
-1. Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,166`
+1. Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,169`
 1. Adds drives to the DSM compatible-drive database [007revad/Synology_HDD_db](https://github.com/007revad/Synology_HDD_db) ☆`6,088`
 1. Union filesystem that pools disks of mixed sizes [trapexit/mergerfs](https://github.com/trapexit/mergerfs) ☆`6,035`
 1. Runs DSM inside a Docker container [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) ☆`4,054`
