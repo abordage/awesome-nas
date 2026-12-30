@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-nas?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-110-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-nas?color=blue)](https://github.com/abordage/awesome-nas/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-79,402-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-79,423-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-nas)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -38,9 +38,9 @@ The list selects live projects by topic and activity. Repository code, dependenc
 ## Operating Systems
 
 - Builds FnNAS images for Amlogic, Allwinner, and Rockchip boards [ophub/fnnas](https://github.com/ophub/fnnas) ☆`3,552`
-- Turns a Pi, old PC, or VM into storage for retro computers [retronas/retronas](https://github.com/retronas/retronas) ☆`1,446`
-- Configures Debian as a NAS with shares, RAID, and Docker [kekylin/debnas](https://github.com/kekylin/debnas) ☆`1,195`
-- Modular OS for small home servers and homelabs [mos-nas/mos-releases](https://github.com/mos-nas/mos-releases) ☆`727`
+- Turns a Pi, old PC, or VM into storage for retro computers [retronas/retronas](https://github.com/retronas/retronas) ☆`1,445`
+- Configures Debian as a NAS with shares, RAID, and Docker [kekylin/debnas](https://github.com/kekylin/debnas) ☆`1,196`
+- Modular OS for small home servers and homelabs [mos-nas/mos-releases](https://github.com/mos-nas/mos-releases) ☆`732`
 - Linux NAS built on Btrfs [rockstor/rockstor-core](https://github.com/rockstor/rockstor-core) ☆`610`
 - NAS appliance on NixOS and bcachefs [nasty-project/nasty](https://github.com/nasty-project/nasty) ☆`477`
 - Notes on replicating Unraid features with Linux tools [TheLinuxGuy/free-unraid](https://github.com/TheLinuxGuy/free-unraid) ☆`113`
@@ -53,10 +53,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="synology--dsm"></a>
 **DSM**
 
-- Adds drives to the DSM compatible-drive database [007revad/Synology_HDD_db](https://github.com/007revad/Synology_HDD_db) ☆`6,093`
-- Runs DSM inside a Docker container [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) ☆`4,055`
+- Adds drives to the DSM compatible-drive database [007revad/Synology_HDD_db](https://github.com/007revad/Synology_HDD_db) ☆`6,096`
+- Runs DSM inside a Docker container [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) ☆`4,054`
 - Creates an M.2 volume on a Synology NAS [007revad/Synology_M2_volume](https://github.com/007revad/Synology_M2_volume) ☆`1,463`
-- Installs Video Station on DSM 7.2.2 and later [007revad/Video_Station_for_DSM_722](https://github.com/007revad/Video_Station_for_DSM_722) ☆`1,274`
+- Installs Video Station on DSM 7.2.2 and later [007revad/Video_Station_for_DSM_722](https://github.com/007revad/Video_Station_for_DSM_722) ☆`1,275`
 - Moves DSM packages between volumes [007revad/Synology_app_mover](https://github.com/007revad/Synology_app_mover) ☆`1,177`
 - Patches face recognition in Synology Photos [jinlife/Synology_Photos_Face_Patch](https://github.com/jinlife/Synology_Photos_Face_Patch) ☆`857`
 - Allows volumes on third-party M.2 drives [007revad/Synology_enable_M2_volume](https://github.com/007revad/Synology_enable_M2_volume) ☆`796`
@@ -89,19 +89,19 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Cross-builds native packages for Synology NAS [SynoCommunity/spksrc](https://github.com/SynoCommunity/spksrc) ☆`3,242`
 - CSI driver that provisions volumes from a Synology NAS [SynologyOpenSource/synology-csi](https://github.com/SynologyOpenSource/synology-csi) ☆`714`
 - Package repository server for SynoCommunity [SynoCommunity/spkrepo](https://github.com/SynoCommunity/spkrepo) ☆`213`
-- Self-hosted SPK repository for DSM 7 [tbc0309/sspks-imnks](https://github.com/tbc0309/sspks-imnks) ☆`101`
+- Self-hosted SPK repository for DSM 7 [tbc0309/sspks-imnks](https://github.com/tbc0309/sspks-imnks) ☆`102`
 - Helm chart for the Synology CSI driver [christian-schlichtherle/synology-csi-chart](https://github.com/christian-schlichtherle/synology-csi-chart) ☆`69`
 
 <a id="synology--drivers"></a>
 **Drivers**
 
-- DSM driver for Realtek USB 2.5GbE adapters [bb-qq/r8152](https://github.com/bb-qq/r8152) ☆`3,178`
+- DSM driver for Realtek USB 2.5GbE adapters [bb-qq/r8152](https://github.com/bb-qq/r8152) ☆`3,177`
 - NVIDIA driver for DiskStation models [pdbear/syno_nvidia_gpu_driver](https://github.com/pdbear/syno_nvidia_gpu_driver) ☆`340`
 
 <a id="synology--loaders"></a>
 **Loaders**
 
-- Redpill recovery loader for DSM on ordinary PCs [RROrg/rr](https://github.com/RROrg/rr) ☆`8,901`
+- Redpill recovery loader for DSM on ordinary PCs [RROrg/rr](https://github.com/RROrg/rr) ☆`8,899`
 - Redpill loader for DSM 7.x on x86-64 hardware [AuxXxilium/arc](https://github.com/AuxXxilium/arc) ☆`3,645`
 - DSM app that manages the Arc loader [AuxXxilium/arc-control](https://github.com/AuxXxilium/arc-control) ☆`85`
 - Utilities for XPEnology setups [AuxXxilium/arc-utils](https://github.com/AuxXxilium/arc-utils) ☆`82`
@@ -116,15 +116,15 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Reads a Hyper Backup archive without the NAS [YordiLorenzo/hbkit](https://github.com/YordiLorenzo/hbkit) ☆`89`
 ## TrueNAS
 
-- Middleware for TrueNAS CORE, Enterprise, and SCALE [truenas/middleware](https://github.com/truenas/middleware) ☆`2,637`
+- Middleware for TrueNAS CORE, Enterprise, and SCALE [truenas/middleware](https://github.com/truenas/middleware) ☆`2,638`
 - CSI driver for TrueNAS and other storage [democratic-csi/democratic-csi](https://github.com/democratic-csi/democratic-csi) ☆`1,356`
 - Web interface for TrueNAS [truenas/webui](https://github.com/truenas/webui) ☆`551`
 - Build system for TrueNAS SCALE [truenas/scale-build](https://github.com/truenas/scale-build) ☆`523`
-- Docker Compose app catalog for TrueNAS [truenas/apps](https://github.com/truenas/apps) ☆`432`
-- Serves TrueNAS block storage to Proxmox VE [truenas/truenas-proxmox-plugin](https://github.com/truenas/truenas-proxmox-plugin) ☆`485`
+- Docker Compose app catalog for TrueNAS [truenas/apps](https://github.com/truenas/apps) ☆`433`
+- Serves TrueNAS block storage to Proxmox VE [truenas/truenas-proxmox-plugin](https://github.com/truenas/truenas-proxmox-plugin) ☆`486`
 - Spins down TrueNAS disks after idle time [ngandrass/truenas-spindown-timer](https://github.com/ngandrass/truenas-spindown-timer) ☆`423`
 - App charts catalog for TrueNAS SCALE [truenas/charts](https://github.com/truenas/charts) ☆`345`
-- Documentation hub for TrueNAS [truenas/documentation](https://github.com/truenas/documentation) ☆`202`
+- Documentation hub for TrueNAS [truenas/documentation](https://github.com/truenas/documentation) ☆`203`
 - FreeBSD base used by TrueNAS CORE [truenas/os](https://github.com/truenas/os) ☆`237`
 - Exports SCALE metrics to Prometheus [Supporterino/truenas-graphite-to-prometheus](https://github.com/Supporterino/truenas-graphite-to-prometheus) ☆`218`
 - CSI driver for TrueNAS storage [truenas/truenas-csi](https://github.com/truenas/truenas-csi) ☆`131`
@@ -140,11 +140,11 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Moves files between disks in an Unraid array [jbrodriguez/unbalance](https://github.com/jbrodriguez/unbalance) ☆`260`
 - Community Applications templates for Unraid [selfhosters/unRAID-CA-templates](https://github.com/selfhosters/unRAID-CA-templates) ☆`211`
 - Builds recovery docs from a live Unraid host [stephondoestech/unraid-config-guardian](https://github.com/stephondoestech/unraid-config-guardian) ☆`171`
-- Manages Unraid over GraphQL through MCP tools [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) ☆`159`
-- API, Connect, and UI for Unraid [unraid/api](https://github.com/unraid/api) ☆`125`
+- Manages Unraid over GraphQL through MCP tools [dinglebear-ai/unraid](https://github.com/dinglebear-ai/unraid) ☆`160`
+- API, Connect, and UI for Unraid [unraid/api](https://github.com/unraid/api) ☆`126`
 - Simplified Chinese translation of the Unraid UI [unraid/lang-zh_CN](https://github.com/unraid/lang-zh_CN) ☆`113`
 - Tailscale plugin that works with the array stopped [dkaser/unraid-tailscale](https://github.com/dkaser/unraid-tailscale) ☆`109`
-- REST, Prometheus, and MCP control of Unraid [tinkerologie/unraid-management-agent](https://github.com/tinkerologie/unraid-management-agent) ☆`88`
+- REST, Prometheus, and MCP control of Unraid [tinkerologie/unraid-management-agent](https://github.com/tinkerologie/unraid-management-agent) ☆`89`
 - Backs up Unraid containers, VMs, and ZFS datasets [tinkerologie/vault](https://github.com/tinkerologie/vault) ☆`69`
 - Grafana and InfluxDB monitoring stack for Unraid [testdasi/grafana-unraid-stack](https://github.com/testdasi/grafana-unraid-stack) ☆`90`
 - Docker templates maintained for Unraid [unraid/docker-templates](https://github.com/unraid/docker-templates) ☆`46`
@@ -152,7 +152,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Converts Community Applications templates to Compose [llalon/unraid-plugin-composerize](https://github.com/llalon/unraid-plugin-composerize) ☆`54`
 ## OpenMediaVault
 
-- Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,174`
+- Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,180`
 - SnapRAID sync, scrub, and mail for Linux and OMV [auanasgheps/snapraid-aio-script](https://github.com/auanasgheps/snapraid-aio-script) ☆`374`
 - Community Kubernetes recipes for OMV [openmediavault/openmediavault-k8s-recipes](https://github.com/openmediavault/openmediavault-k8s-recipes) ☆`97`
 ## QNAP
@@ -167,7 +167,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Python module for the QNAP LCD and panel keys [bkram/qnapdisplay](https://github.com/bkram/qnapdisplay) ☆`64`
 ## Storage
 
-- Union filesystem that pools disks of mixed sizes [trapexit/mergerfs](https://github.com/trapexit/mergerfs) ☆`6,040`
+- Union filesystem that pools disks of mixed sizes [trapexit/mergerfs](https://github.com/trapexit/mergerfs) ☆`6,041`
 - Parity for disk arrays with recovery from six failures [amadvance/snapraid](https://github.com/amadvance/snapraid) ☆`2,617`
 - Cockpit plugin for Samba, NFS, iSCSI, and S3 [45Drives/cockpit-file-sharing](https://github.com/45Drives/cockpit-file-sharing) ☆`1,032`
 - File browser for a NAS host in Cockpit [45Drives/cockpit-navigator](https://github.com/45Drives/cockpit-navigator) ☆`753`
@@ -179,7 +179,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Storage benchmark plugin for Cockpit [45Drives/cockpit-benchmark](https://github.com/45Drives/cockpit-benchmark) ☆`70`
 ## Other Hardware
 
-- Controls LEDs on UGREEN DX and DXP NAS [miskcoo/ugreen_leds_controller](https://github.com/miskcoo/ugreen_leds_controller) ☆`684`
+- Controls LEDs on UGREEN DX and DXP NAS [miskcoo/ugreen_leds_controller](https://github.com/miskcoo/ugreen_leds_controller) ☆`685`
 - Linux driver for ASUSTOR buttons and LEDs [mafredri/asustor-platform-driver](https://github.com/mafredri/asustor-platform-driver) ☆`109`
 
 
@@ -189,30 +189,30 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Redpill recovery loader for DSM on ordinary PCs [RROrg/rr](https://github.com/RROrg/rr) ☆`8,901`
-1. Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,174`
-1. Adds drives to the DSM compatible-drive database [007revad/Synology_HDD_db](https://github.com/007revad/Synology_HDD_db) ☆`6,093`
-1. Union filesystem that pools disks of mixed sizes [trapexit/mergerfs](https://github.com/trapexit/mergerfs) ☆`6,040`
-1. Runs DSM inside a Docker container [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) ☆`4,055`
+1. Redpill recovery loader for DSM on ordinary PCs [RROrg/rr](https://github.com/RROrg/rr) ☆`8,899`
+1. Network-attached storage based on Debian [openmediavault/openmediavault](https://github.com/openmediavault/openmediavault) ☆`7,180`
+1. Adds drives to the DSM compatible-drive database [007revad/Synology_HDD_db](https://github.com/007revad/Synology_HDD_db) ☆`6,096`
+1. Union filesystem that pools disks of mixed sizes [trapexit/mergerfs](https://github.com/trapexit/mergerfs) ☆`6,041`
+1. Runs DSM inside a Docker container [vdsm/virtual-dsm](https://github.com/vdsm/virtual-dsm) ☆`4,054`
 1. Redpill loader for DSM 7.x on x86-64 hardware [AuxXxilium/arc](https://github.com/AuxXxilium/arc) ☆`3,645`
 1. Builds FnNAS images for Amlogic, Allwinner, and Rockchip boards [ophub/fnnas](https://github.com/ophub/fnnas) ☆`3,552`
 1. Cross-builds native packages for Synology NAS [SynoCommunity/spksrc](https://github.com/SynoCommunity/spksrc) ☆`3,242`
-1. DSM driver for Realtek USB 2.5GbE adapters [bb-qq/r8152](https://github.com/bb-qq/r8152) ☆`3,178`
-1. Middleware for TrueNAS CORE, Enterprise, and SCALE [truenas/middleware](https://github.com/truenas/middleware) ☆`2,637`
+1. DSM driver for Realtek USB 2.5GbE adapters [bb-qq/r8152](https://github.com/bb-qq/r8152) ☆`3,177`
+1. Middleware for TrueNAS CORE, Enterprise, and SCALE [truenas/middleware](https://github.com/truenas/middleware) ☆`2,638`
 1. Parity for disk arrays with recovery from six failures [amadvance/snapraid](https://github.com/amadvance/snapraid) ☆`2,617`
 1. Creates an M.2 volume on a Synology NAS [007revad/Synology_M2_volume](https://github.com/007revad/Synology_M2_volume) ☆`1,463`
-1. Turns a Pi, old PC, or VM into storage for retro computers [retronas/retronas](https://github.com/retronas/retronas) ☆`1,446`
+1. Turns a Pi, old PC, or VM into storage for retro computers [retronas/retronas](https://github.com/retronas/retronas) ☆`1,445`
 1. CSI driver for TrueNAS and other storage [democratic-csi/democratic-csi](https://github.com/democratic-csi/democratic-csi) ☆`1,356`
-1. Installs Video Station on DSM 7.2.2 and later [007revad/Video_Station_for_DSM_722](https://github.com/007revad/Video_Station_for_DSM_722) ☆`1,274`
-1. Configures Debian as a NAS with shares, RAID, and Docker [kekylin/debnas](https://github.com/kekylin/debnas) ☆`1,195`
+1. Installs Video Station on DSM 7.2.2 and later [007revad/Video_Station_for_DSM_722](https://github.com/007revad/Video_Station_for_DSM_722) ☆`1,275`
+1. Configures Debian as a NAS with shares, RAID, and Docker [kekylin/debnas](https://github.com/kekylin/debnas) ☆`1,196`
 1. Moves DSM packages between volumes [007revad/Synology_app_mover](https://github.com/007revad/Synology_app_mover) ☆`1,177`
 1. Cockpit plugin for Samba, NFS, iSCSI, and S3 [45Drives/cockpit-file-sharing](https://github.com/45Drives/cockpit-file-sharing) ☆`1,032`
 1. Patches face recognition in Synology Photos [jinlife/Synology_Photos_Face_Patch](https://github.com/jinlife/Synology_Photos_Face_Patch) ☆`857`
 1. Allows volumes on third-party M.2 drives [007revad/Synology_enable_M2_volume](https://github.com/007revad/Synology_enable_M2_volume) ☆`796`
 1. File browser for a NAS host in Cockpit [45Drives/cockpit-navigator](https://github.com/45Drives/cockpit-navigator) ☆`753`
-1. Modular OS for small home servers and homelabs [mos-nas/mos-releases](https://github.com/mos-nas/mos-releases) ☆`727`
+1. Modular OS for small home servers and homelabs [mos-nas/mos-releases](https://github.com/mos-nas/mos-releases) ☆`732`
 1. CSI driver that provisions volumes from a Synology NAS [SynologyOpenSource/synology-csi](https://github.com/SynologyOpenSource/synology-csi) ☆`714`
-1. Controls LEDs on UGREEN DX and DXP NAS [miskcoo/ugreen_leds_controller](https://github.com/miskcoo/ugreen_leds_controller) ☆`684`
+1. Controls LEDs on UGREEN DX and DXP NAS [miskcoo/ugreen_leds_controller](https://github.com/miskcoo/ugreen_leds_controller) ☆`685`
 1. Python wrapper around the DSM API [N4S4/synology-api](https://github.com/N4S4/synology-api) ☆`618`
 
 
